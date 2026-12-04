@@ -2,7 +2,6 @@ export const site = {
   name: 'Steven Balalis',
   title: 'Steven Balalis — Technical Leader',
   tagline: 'Engineering leadership · AI systems · data platforms · hands-on builder',
-  email: 'Steven.Balalis@gmail.com',
   location: 'Lansdale, PA',
   linkedin: 'https://linkedin.com/in/stevenbalalis',
   github: 'https://github.com/balaliss',

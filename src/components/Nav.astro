@@ -11,11 +11,11 @@ const links = [
   { href: '/#work', label: 'Work', match: '/work' },
   { href: '/writing', label: 'Writing', match: '/writing' },
   { href: '/resume.pdf', label: 'Resume', match: '/resume' },
-  { href: `mailto:${site.email}`, label: 'Contact', match: 'mailto' },
+  { href: site.linkedin, label: 'Contact', match: 'external' },
 ];
 
 function isActive(href: string, match: string) {
-  if (match === 'mailto') return false;
+  if (match === 'external') return false;
   if (match === '/work') return current.startsWith('/work') || current === '/#work';
   return current.startsWith(match);
 }

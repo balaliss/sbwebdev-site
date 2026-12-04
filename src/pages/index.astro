@@ -9,7 +9,6 @@ const jsonLd = {
   name: site.name,
   jobTitle: 'Technical Leader',
   url: site.url,
-  email: site.email,
   address: {
     '@type': 'PostalAddress',
     addressLocality: 'Lansdale',
@@ -39,7 +38,6 @@ const jsonLd = {
         <a class="btn btn-primary" href="#work">View work</a>
         <a class="btn btn-secondary" href="/resume.pdf">Download resume</a>
         <a class="btn btn-secondary" href={site.linkedin} rel="noopener noreferrer">LinkedIn</a>
-        <a class="btn btn-secondary" href={`mailto:${site.email}`}>Email</a>
         <a class="btn btn-secondary" href={site.substack} rel="noopener noreferrer">Substack</a>
       </div>
     </div>
@@ -98,7 +96,7 @@ const jsonLd = {
           SaaS, and AI-native companies. Clear scope, sustainable pace, teams that ship real systems.
         </p>
         <p style="margin-bottom: 0">
-          <a href={`mailto:${site.email}`}>Steven.Balalis@gmail.com</a> · {site.location}
+          <a href={site.linkedin} rel="noopener noreferrer">LinkedIn</a> · {site.location}
         </p>
       </div>
     </div>
